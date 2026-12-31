@@ -1,16 +1,10 @@
 <div align="center">
 
-<!-- Banner minimalista -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d2b45,50:1a4369,100:c87a55&height=180&section=header&text=Anderson%20Espinosa&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20Student%20%7C%20Full-Stack%20%26%20Mobile%20Developer&descAlignY=60&descSize=16" width="100%" alt="Banner de Anderson Espinosa" />
+<img src="./assets/banner.svg" width="100%" alt="Anderson Espinosa - Software Engineering Student & Full-Stack Developer" />
 
-<p>
-  <a href="https://www.linkedin.com/in/anderson-espinosa-459026359/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:anderespi@outlook.es">
-    <img src="https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email" />
-  </a>
-</p>
+<br />
+
+<a href="https://www.linkedin.com/in/anderson-espinosa-459026359/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="mailto:anderespi@outlook.es"><img src="https://img.shields.io/badge/anderespi%40outlook.es-1a4369?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
 
 </div>
 
