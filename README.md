@@ -10,18 +10,18 @@
 
 ---
 
-### 👋 Sobre mí
+### Sobre mí
 
-Soy estudiante de **Ingeniería en Software** en la **Universidad de Guayaquil** (Ecuador). Me apasiona transformar ideas en aplicaciones funcionales y bien diseñadas, trabajando tanto en el **backend** y bases de datos como en interfaces modernas y experiencias **UI/UX**.
+Soy estudiante de **Ingeniería en Software** en la **Universidad de Guayaquil** (Ecuador). Me enfoco en transformar ideas en aplicaciones funcionales y bien diseñadas, trabajando tanto en el **backend** y bases de datos como en interfaces modernas y experiencias **UI/UX**.
 
-- 💻 Desarrollo aplicaciones web **Full-Stack** (React / Next.js, Node.js, Python, Java) y **móviles** (Flutter / Dart).
-- 🎨 Me enfoco en interfaces limpias, prototipado en **Figma** y código organizado.
-- 🗄️ Experiencia en modelado relacional con **PostgreSQL**, **SQL Server** y **MySQL**.
-- 🐳 Trabajo con **Docker** y control de versiones con **Git & GitHub**.
+- Desarrollo aplicaciones web **Full-Stack** (React / Next.js, Node.js, Python, Java) y **móviles** (Flutter / Dart).
+- Diseño interfaces limpias, prototipado en **Figma** y código organizado.
+- Experiencia en modelado relacional con **PostgreSQL**, **SQL Server** y **MySQL**.
+- Trabajo con **Docker** y control de versiones con **Git & GitHub**.
 
 ---
 
-### 🛠️ Stack Tecnológico
+### Stack Tecnológico
 
 <div align="center">
 
@@ -41,7 +41,7 @@ Soy estudiante de **Ingeniería en Software** en la **Universidad de Guayaquil**
 
 ---
 
-### 🚀 Proyectos Destacados
+### Proyectos Destacados
 
 | Proyecto | Descripción | Tecnologías |
 | :--- | :--- | :--- |
@@ -49,12 +49,3 @@ Soy estudiante de **Ingeniería en Software** en la **Universidad de Guayaquil**
 | **[RadioCarro](https://github.com/Anderaef/RadioCarro)** | Aplicación móvil diseñada para radio en dispositivos Android. | `Dart` `Flutter` `Android` |
 | **[MiPerfil](https://github.com/Anderaef/MiPerfil)** | Perfil profesional y currículum web interactivo con diseño responsivo. | `HTML5` `CSS3` |
 | **[ws_dawa](https://github.com/Anderaef/ws_dawa)** | Proyecto académico de desarrollo de aplicaciones web (DAWA). | `Python` |
-
----
-
-### 📊 Actividad en GitHub
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Anderaef&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Estadísticas de GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anderaef&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Lenguajes más usados" />
-</div>
