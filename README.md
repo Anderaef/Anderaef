@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Anderson Espinosa - Software Engineering Student & Full-Stack Developer" />
-
-<br />
-
-<a href="https://www.linkedin.com/in/anderson-espinosa-459026359/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="mailto:anderespi@outlook.es"><img src="https://img.shields.io/badge/anderespi%40outlook.es-1a4369?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
+<img src="./assets/banner.svg" width="100%" alt="Anderson Espinosa" />
 
 </div>
 
