@@ -46,8 +46,8 @@
     </text>
 
     <!-- Subtitle -->
-    <text x="500" y="138" text-anchor="middle" fill="#b8d4f2" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="1.2">
-      SOFTWARE ENGINEERING STUDENT  •  FULL-STACK &amp; MOBILE DEVELOPER
+    <text x="500" y="138" text-anchor="middle" fill="#b8d4f2" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="1.5">
+      DESARROLLADOR DE SOFTWARE  •  FULL-STACK &amp; MOBILE
     </text>
 
     <!-- Location pill -->
