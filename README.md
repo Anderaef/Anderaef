@@ -29,13 +29,9 @@ Soy estudiante de **Ingeniería en Software** en la **Universidad de Guayaquil**
 
 [![Backend & DB](https://skillicons.dev/icons?i=nodejs,express,java,python,php,postgres,mysql)](https://skillicons.dev)
 
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge)
-
 **Herramientas**
 
 [![Herramientas](https://skillicons.dev/icons?i=git,github,docker,vscode)](https://skillicons.dev)
-
-![MySQL Workbench](https://img.shields.io/badge/MySQL_Workbench-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 </div>
 
