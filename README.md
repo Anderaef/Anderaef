@@ -4,7 +4,7 @@
 
 <br />
 
-<a href="https://anderaef.github.io/MiPerfil/"><img src="https://img.shields.io/badge/Portafolio-c87a55?style=for-the-badge&logoColor=white" alt="Portafolio" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/anderson-espinosa-459026359/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="mailto:anderespi@outlook.es"><img src="https://img.shields.io/badge/anderespi%40outlook.es-1a4369?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/anderson-espinosa-459026359/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="mailto:anderespi@outlook.es"><img src="https://img.shields.io/badge/anderespi%40outlook.es-1a4369?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
 
 </div>
 
@@ -47,5 +47,5 @@ Soy estudiante de **Ingeniería en Software** en la **Universidad de Guayaquil**
 | :--- | :--- | :--- |
 | **[Sistema-para-Veterinaria](https://github.com/Anderaef/Sistema-para-Veterinaria)** | **VetClinic** — Sistema de gestión de usuarios, clientes, mascotas y citas médicas con módulos para Admin, Recepcionista y Veterinario. | `Java` `Swing` `MVC` `PostgreSQL` |
 | **[RadioCarro](https://github.com/Anderaef/RadioCarro)** | Aplicación móvil diseñada para radio en dispositivos Android. | `Dart` `Flutter` `Android` |
-| **[MiPerfil](https://github.com/Anderaef/MiPerfil)** | Perfil profesional y currículum web interactivo ([ver en vivo](https://anderaef.github.io/MiPerfil/)). | `HTML5` `CSS3` |
+| **[MiPerfil](https://github.com/Anderaef/MiPerfil)** | Perfil profesional y currículum web interactivo con diseño responsivo. | `HTML5` `CSS3` |
 | **[ws_dawa](https://github.com/Anderaef/ws_dawa)** | Proyecto académico de desarrollo de aplicaciones web (DAWA). | `Python` |
